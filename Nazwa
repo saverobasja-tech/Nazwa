@@ -1,0 +1,129 @@
+index.html.<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minal Aidzin Yaa 🤍 (Nailong Background)</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        body {
+            /* === BAGIAN INI UNTUK BACKGROUND NAILONG === */
+            background-image: url('https://w0.peakpx.com/wallpaper/559/314/HD-wallpaper-nailong-cartoon-funny-love-cute.jpg');
+            /* Link gambar Nailong Gemoy & Estetik */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            /* Agar background tidak ikut scroll */
+            /* === AKHIR BAGIAN BACKGROUND === */
+            
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Overlay halus agar teks tetap jelas terbaca */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            /* Putih tipis agar Nailong tetap kelihatan */
+            z-index: 1;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.96); /* Kotak pesan putih solid */
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 400px;
+            width: 100%;
+            z-index: 10; /* Berada di atas background */
+            backdrop-filter: blur(5px);
+            border: 2px solid #ffffff;
+            animation: muncul 1s ease-out;
+        }
+
+        @keyframes muncul {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { color: #5a7d4f; font-size: 22px; margin-bottom: 15px; }
+        p { color: #555; font-size: 15px; line-height: 1.6; }
+        
+        .btn-buka {
+            margin-top: 25px;
+            background: linear-gradient(135deg, #aed581 0%, #8bc34a 100%);
+            color: white;
+            border: none;
+            padding: 14px 40px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(139, 195, 74, 0.3);
+            font-size: 16px;
+        }
+
+        .btn-buka:hover { transform: scale(1.05); box-shadow: 0 8px 25px rgba(139, 195, 74, 0.5); }
+
+        /* Bagian Pesan Rahasia */
+        #pesan {
+            display: none;
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        .isi-pesan {
+            background: #fdfdfd;
+            padding: 20px;
+            border-radius: 20px;
+            border-left: 5px solid #8bc34a;
+            line-height: 1.8;
+            color: #333;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="tampilanAwal">
+            <div style="font-size: 70px; margin-bottom: 15px;">🐲✨</div>
+            <h1>Minal Aidzin Wal Faizin</h1>
+            <p>Ada pesan tulus dari aku buat kamu... Semoga berkenan.</p>
+            <button class="btn-buka" onclick="bukaPesan()">Buka Pesan 🤍</button>
+        </div>
+
+        <div id="pesan">
+            <div style="font-size: 40px; margin-bottom: 20px; text-align: center;">🕊️🤍</div>
+            <div class="isi-pesan">
+                <b>Minal aidzin yaa 🤍 Mohon maaf lahir dan batin.</b><br><br>
+                Maaf ya kalau kemarin-kemarin aku sempat bikin kamu nggak nyaman, atau ada sikap dan kata-kataku yang kurang berkenan. Aku sadar kalau kemarin aku sempat berlebihan, baik dari cara chatting maupun sikapku ke kamu. Sekarang aku sudah coba banyak introspeksi diri.<br><br>
+                Jadi untuk sementara, aku nggak berani ngechat kamu duluan. Aku takut malah ganggu kamu lagi atau bikin kamu kepikiran yang aneh-aneh.<br><br>
+                Semoga keberuntungan selalu menyertai kamu. <b>Have a nice day!</b>
+            </div>
+            <p style="margin-top: 25px; color: #bbb; font-size: 12px; text-align: center;">- Terima kasih sudah mau membaca -</p>
+        </div>
+    </div>
+
+    <script>
+        function bukaPesan() {
+            // Efek transisi halus
+            const awal = document.getElementById('tampilanAwal');
+            const pesan = document.getElementById('pesan');
+            
+            awal.style.display = 'none';
+            pesan.style.display = 'block';
+            pesan.style.animation = 'muncul 0.8s ease-in-out';
+        }
+    </script>
+</body>
+</html>
